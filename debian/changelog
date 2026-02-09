@@ -1,8 +1,63 @@
-yasm (1.3.0-2.2) UNRELEASED; urgency=medium
+yasm (1.3.0-8) unstable; urgency=medium
 
-  * update
+  * QA upload.
 
- -- Sam Hocevar <sho@debian.org>  Thu, 16 Jun 2022 14:37:42 +0800
+  * Added 1020-hash-null-CVE-2021-33456.patch (Closes: #1119172).
+  * Updated d/watch file format to version 5.
+
+ -- Syed Shahrukh Hussain <syed.shahrukh@ossrevival.org>  Tue, 28 Oct 2025 02:40:00 +0500
+
+yasm (1.3.0-7) unstable; urgency=medium
+
+  * QA upload.
+
+  * Added 1000-x86-dir-cpu-CVE-2023-29579.patch to solve crash bug
+    (Closes: #1035951).
+  * Added 1010-nasm-pp-no-env-CVE-2021-33464.patch to solve crash bug
+    (Closes: #1016353).
+
+ -- Petter Reinholdtsen <pere@debian.org>  Wed, 30 Apr 2025 07:59:59 +0200
+
+yasm (1.3.0-6) unstable; urgency=medium
+
+  * QA upload.
+
+  * Switched d/watch to current github repository.
+  * Switched homepage in d/control to https://github.com/yasm/yasm/
+    while https://www.tortall.net/projects/yasm/ is dead.
+  * Added 000-gcc-15.patch to fix GCC 15 build problem
+    (Closes: #1098187).
+  * Disabled non-working parallel build (Closes: #1103250).
+  * Updated Standards-Version from 4.7.0 to 4.7.2.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Mon, 28 Apr 2025 23:48:47 +0200
+
+yasm (1.3.0-5) unstable; urgency=medium
+
+  * QA upload.
+
+  * Updated vcs in d/control to Salsa.
+  * Added d/gbp.conf to enforce the use of pristine-tar.
+  * Updated Standards-Version from 3.9.6 to 4.7.0.
+  * Switched project home URL to https.
+  * Switched to debhelper compat level 12.
+  * Removed template text from d/watch.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Mon, 22 Apr 2024 00:19:50 +0200
+
+yasm (1.3.0-4) unstable; urgency=medium
+
+  * QA upload.
+  * Drop non-existing Vcs.
+
+ -- Bastian Germann <bage@debian.org>  Wed, 14 Dec 2022 15:47:35 +0100
+
+yasm (1.3.0-3) unstable; urgency=medium
+
+  * QA upload.
+  * Set maintainer to Debian QA Group <packages@qa.debian.org>. (see: #1011573)
+
+ -- Marcos Talau <talau@debian.org>  Wed, 16 Nov 2022 06:39:57 -0300
 
 yasm (1.3.0-2.2) unstable; urgency=medium
 
