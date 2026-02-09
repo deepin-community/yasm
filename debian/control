@@ -1,12 +1,13 @@
 Source: yasm
 Section: devel
 Priority: optional
-Maintainer: Sam Hocevar <sho@debian.org>
-Build-Depends: debhelper (>= 9.0), dh-autoreconf, bison, gettext, xmlto, python3
-Standards-Version: 3.9.6
-Vcs-Svn: svn://svn.debian.org/sam-hocevar/pkg-misc/unstable/yasm
-Vcs-Browser: http://svn.debian.org/wsvn/sam-hocevar/pkg-misc/unstable/yasm/
-Homepage: http://www.tortall.net/projects/yasm/
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Build-Depends: debhelper-compat (= 12), bison, gettext, xmlto, python3
+Standards-Version: 4.7.2
+Homepage: https://github.com/yasm/yasm/
+Vcs-Browser: https://salsa.debian.org/debian/yasm
+Vcs-Git: https://salsa.debian.org/debian/yasm.git
+Rules-Requires-Root: no
 
 Package: yasm
 Architecture: any

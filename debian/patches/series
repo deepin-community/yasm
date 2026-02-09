@@ -1,2 +1,6 @@
+0000-gcc-15.patch
 100_ytasm_parsing_error.diff
 autoconf.patch
+1000-x86-dir-cpu-CVE-2023-29579.patch
+1010-nasm-pp-no-env-CVE-2021-33464.patch
+1020-hash-null-CVE-2021-33456.patch
